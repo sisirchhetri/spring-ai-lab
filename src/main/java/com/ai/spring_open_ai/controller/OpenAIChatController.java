@@ -57,5 +57,11 @@ public class OpenAIChatController {
 		return messageRoleService.checkPolicy4(message);
 	}
 
+	@GetMapping("/guideme")
+	public String guideMe(@RequestParam String topic, @RequestParam String level, @RequestParam int points) {
+		return messageRoleService.guideMe(topic, level, points);
+	}
+	
+
 
 }

@@ -153,5 +153,11 @@ public class MessageRoleService {
 
     }
 
+    public String guideMe(String topic, String level, int points) {
+        return this.chatClient.prompt()
+                .system("You are a tech lassistant." + " give best answer to the students and make sure your answer")
+                .user("Explain me " + topic + " in " + level + " level with" + points).call().content();
+    }
+
 
 }
